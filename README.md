@@ -1,5 +1,5 @@
 ## Stripper-rs
-Simple tool for stripping unnecessary strings from different types of files including executables.
+Simple tool for stripping unnecessary strings for different types of files including executables.
 
 ### Features
 1. Stripping u8 (const char*) strings
