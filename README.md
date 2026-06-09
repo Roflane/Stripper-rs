@@ -1,4 +1,4 @@
-## Stripper-rs
+## Stripper-rs - string stripper CLI tool
 Simple tool for stripping unnecessary strings for different types of files including executables.
 
 ### Features
